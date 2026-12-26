@@ -89,8 +89,8 @@ here's what i came up with..<br><br>
 
 to keep persistency, as we saw at the code analysis section, xworm copied itself a couple of times at `User\AppData\Roaming` also at  startup.
 ![image](/assets/images/xworm/writefilefilterd.PNG)
-![image](/assets/images/xworm/ratinroaming folder.PNG)
-![image](/assets/images/xworm/startup folder.PNG)<br><br>
+![image](/assets/images/xworm/ratinroaming_folder.PNG)
+![image](/assets/images/xworm/startup_folder.PNG)<br><br>
 
 i also found out that it was keylogging my keystrokes the whole time! and logging it at `User\AppData\Local\temp` as `log.tmp` 
 ![image](/assets/images/xworm/keylogger.PNG)
@@ -109,11 +109,11 @@ the malware reads it so it can assume weather it's in a sandbox/vm or not, are f
 it's also kind of stealthy way of recon, allowing the malware to recon in a low noise <br><br>
 
 there were so much reg keys created, on of theme is the one at `Run` as we saw earlier at the code analysis section
-![image](/assets/images/xworm/run%20presistence.PNG)
+![image](/assets/images/xworm/run_presistence.PNG)
 to keep persistency .
 
 after extracting ProcMon logs, with the help of ProcDot i managed to make this graph of sequence from the process creation and what did xworm tried to do.
-![image](/assets/images/xworm/procdotgraph sequence.png)
+![image](/assets/images/xworm/procdotgraph_sequence.png)
 the malware reads several Windows registry keys related to internet zone settings to understand the network environment it is running in. 
 these keys help determine:<br>
 -whether the system is part of a local corporate network (Intranet) <br>
